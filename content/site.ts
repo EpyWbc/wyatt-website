@@ -3,7 +3,7 @@
 
 export const site = {
   name: "Wyatt Campbell",
-  roles: ["Software Developer", "Web Designer", "Problem Solver"],
+  role: "Software Developer",
   tagline: "I build fast, thoughtful software and websites that feel alive.",
   email: "you@example.com",
   location: "Your City, ST",

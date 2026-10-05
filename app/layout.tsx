@@ -1,26 +1,24 @@
 import type { Metadata, Viewport } from "next";
-import { Space_Grotesk, DM_Sans, JetBrains_Mono } from "next/font/google";
+import { Archivo } from "next/font/google";
 import { site } from "@/content/site";
 import "./globals.css";
 
-const heading = Space_Grotesk({ variable: "--font-heading", subsets: ["latin"] });
-const body = DM_Sans({ variable: "--font-body", subsets: ["latin"] });
-const code = JetBrains_Mono({ variable: "--font-code", subsets: ["latin"] });
+const archivo = Archivo({ variable: "--font-archivo", subsets: ["latin"], axes: ["wdth"] });
 
 export const metadata: Metadata = {
   // TODO(wyatt): set to your domain, e.g. new URL("https://wyattcampbell.dev")
   metadataBase: new URL("http://localhost:3000"),
-  title: `${site.name} — ${site.roles[0]}`,
+  title: `${site.name} — ${site.role}`,
   description: site.tagline,
   openGraph: { title: site.name, description: site.tagline, type: "website" },
 };
 
-export const viewport: Viewport = { themeColor: "#05070d" };
+export const viewport: Viewport = { themeColor: "#dde1e6" };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${heading.variable} ${body.variable} ${code.variable} antialiased`}>
-      <body className="min-h-dvh overflow-x-clip font-sans">{children}</body>
+    <html lang="en" className={`${archivo.variable} antialiased`}>
+      <body className="overflow-x-clip font-sans">{children}</body>
     </html>
   );
 }
