@@ -1,20 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --paper: #dde1e6;
-  --ink: #111827;
-  --graphite: #4c5563;
-  --survey: #2e3bff;
-  --hair: rgb(17 24 39 / 0.14);
+  --bg: #e7e9ed;
+  --ink: #0e1014;
 }
 
 @theme inline {
-  --color-paper: var(--paper);
+  --color-bg: var(--bg);
   --color-ink: var(--ink);
-  --color-graphite: var(--graphite);
-  --color-survey: var(--survey);
-  --color-hair: var(--hair);
-  --font-sans: var(--font-archivo);
+  --font-sans: var(--font-geist);
+  --font-display: var(--font-archivo);
 }
 
 html {
@@ -22,26 +17,38 @@ html {
 }
 
 body {
-  background: var(--paper);
+  background: var(--bg);
   color: var(--ink);
 }
 
 ::selection {
-  background: var(--survey);
-  color: var(--paper);
+  background: var(--ink);
+  color: var(--bg);
 }
 
 :focus-visible {
-  outline: 2px solid var(--survey);
+  outline: 2px solid var(--ink);
   outline-offset: 3px;
 }
 
-/* Archivo's width axis is the display voice: extra-expanded and heavy. */
+/* Archivo's width axis is the display voice: expanded and heavy. */
 .wide {
-  font-stretch: 125%;
+  font-family: var(--font-archivo);
+  font-stretch: 118%;
   font-weight: 800;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.03em;
   line-height: 0.95;
+}
+
+/* film grain on a fixed layer, never on scrolling content */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
 @media (prefers-reduced-motion: reduce) {
