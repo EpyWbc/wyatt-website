@@ -7,22 +7,22 @@ import { ArrowUpRight } from "@phosphor-icons/react";
 
 export const ease = [0.32, 0.72, 0, 1] as const;
 
-const Crystal = dynamic(() => import("./Crystal"), {
+const LaptopScene = dynamic(() => import("./Laptop"), {
   ssr: false,
   loading: () => null,
 });
 
-export function HeroScene({ name }: { name: string }) {
+export function HeroScene({ lines }: { lines: string[] }) {
   const still = !!useReducedMotion();
   return (
     <motion.div
-      className="absolute inset-0"
+      className="size-full"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ duration: 1.4, ease }}
       aria-hidden
     >
-      <Crystal name={name} still={still} />
+      <LaptopScene lines={lines} still={still} />
     </motion.div>
   );
 }

@@ -33,19 +33,36 @@ function Heading({ eyebrow, title, intro }: { eyebrow: string; title: string; in
 }
 
 export function Hero() {
+  // The laptop screen types these out; they come straight from content/site.ts.
+  const terminal = [
+    "$ whoami",
+    `${site.name}, ${site.role.toLowerCase()}`,
+    "",
+    "$ ls projects/",
+    ...projects.map((p) => `  ${p.title}`),
+    "",
+    "$ ls clients/",
+    ...work.map((w) => `  ${w.name}`),
+    "",
+    "$ cat contact.txt",
+    `  ${site.email}`,
+    "$ ",
+  ];
   return (
-    <header className="relative min-h-[100dvh] overflow-hidden">
-      <HeroScene name={site.name} />
-      <h1 className="sr-only">{site.name}, {site.role}</h1>
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 flex flex-col gap-6 px-4 pb-10 sm:flex-row sm:items-end sm:justify-between sm:px-10 sm:pb-12">
+    <header className="relative grid min-h-[100dvh] items-center overflow-hidden pt-24 md:grid-cols-[1fr_1.3fr] md:pt-0">
+      <div className="order-2 px-4 pb-16 sm:px-10 md:order-1 md:pb-0 md:pl-14">
         <Eyebrow>{site.role}</Eyebrow>
-        <div className="pointer-events-auto max-w-sm">
-          <p className="text-lg leading-snug text-ink/70">{site.tagline}</p>
-          <div className="mt-6 flex flex-wrap gap-3">
-            <PillLink href="#projects" dark>See projects</PillLink>
-            <PillLink href={site.resumePdf} download>Resume</PillLink>
-          </div>
+        <h1 className="wide mt-6 text-[clamp(3rem,7vw,7rem)]">
+          {site.name.split(" ").map((w) => <span key={w} className="block">{w}</span>)}
+        </h1>
+        <p className="mt-6 max-w-sm text-lg leading-snug text-ink/70">{site.tagline}</p>
+        <div className="mt-8 flex flex-wrap gap-3">
+          <PillLink href="#projects" dark>See projects</PillLink>
+          <PillLink href={site.resumePdf} download>Resume</PillLink>
         </div>
+      </div>
+      <div className="order-1 h-[50dvh] md:order-2 md:h-[100dvh]" aria-hidden>
+        <HeroScene lines={terminal} />
       </div>
     </header>
   );
