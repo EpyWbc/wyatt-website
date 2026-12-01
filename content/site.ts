@@ -13,8 +13,7 @@ export const site = {
     "Building apps, websites, and AI-powered content for small businesses.",
     "B.S. Information Communication & Technology, Florida State University (expected May 2027).",
   ],
-  // TODO(wyatt): resume spells it "campbel10l"; confirm this is right.
-  email: "wyatt.campbel10l@outlook.com",
+  email: "wyatt.campbell10@outlook.com",
   location: "Tallahassee, FL",
   resumePdf: "/wyatt-personal/Wambell_Resume-Updated.pdf",
   links: [
