@@ -50,14 +50,14 @@ export const projects: Project[] = [
   {
     title: "Android Apps & PHP Portfolio",
     course: "LIS4381 · Mobile Web Application Development",
-    description: "Android apps built in Android Studio, plus a PHP and MySQL pet store with regex validation, PDO prepared statements, and a jQuery DataTables view.",
+    description: "Android apps built in Android Studio, plus a PHP and MySQL pet store with full create, read, update and delete, server-side regex validation, PDO prepared statements, and a live RSS feed page.",
     stack: ["Java", "Android Studio", "PHP", "MySQL", "Bootstrap"],
     repo: "https://github.com/WyattC-FSU-Coursework/lis4381",
   },
   {
     title: "Data Analysis in Python & R",
-    course: "LIS4369 · Extensive Enterprise Solutions",
-    description: "Cleaning and analyzing real data sets with pandas, pulling market and economic data from FRED and yfinance, and charting it with Plotly and R.",
+    course: "LIS4369 · Extensible Enterprise Solutions",
+    description: "Cleaning and analyzing real data sets with pandas, pulling market and economic data from FRED and yfinance, charting it with Plotly, and writing statistical reports in R.",
     stack: ["Python", "pandas", "Jupyter", "Plotly", "R"],
     repo: "https://github.com/WyattC-FSU-Coursework/lis4369",
   },
