@@ -100,7 +100,7 @@ export const experience: Entry[] = [
     points: [
       "Manage 10+ websites, growing traffic through search engine optimization and Google Ads CPM campaigns.",
       "Run AI and machine-learning workflows that automate content creation across those sites.",
-      "Built and supported WordPress websites before the team migrated off the platform.",
+      "Built and supported WordPress websites, then helped migrate them to a modern web stack.",
       "Provide introductory support for IT systems and network topologies.",
     ],
   },
