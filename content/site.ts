@@ -23,8 +23,8 @@ export const site = {
   ],
   // TODO(wyatt): drafted from your resume; rewrite in your own voice.
   about: [
-    "I'm an Information Communication & Technology student at Florida State University and an IT support associate at Epyon Technologies, where I manage more than ten websites. Day to day that means SEO, Google Ads, WordPress builds, and AI workflows that automate content creation.",
-    "I like the overlap between building things and getting them found. Outside of work I'm on the FSU Women's Basketball scout team, and you'll find me on a golf course or following FSU sports.",
+    "I'm an Information Communication & Technology student at Florida State University and an IT support associate at Epyon Technologies, where I manage more than ten websites. Day to day that means SEO, Google Ads, and AI workflows that automate content creation.",
+    "I like the overlap between building things and getting them found. Outside of work you'll find me on a golf course or following FSU sports.",
   ],
   // Put files in public/images/ and reference as "/images/name.jpg"
   photos: [] as { src: string; alt: string }[],
@@ -86,7 +86,7 @@ export const experience: Entry[] = [
     points: [
       "Manage 10+ websites, growing traffic through search engine optimization and Google Ads CPM campaigns.",
       "Run AI and machine-learning workflows that automate content creation across those sites.",
-      "Build and support WordPress websites.",
+      "Built and supported WordPress websites before the team migrated off the platform.",
       "Provide introductory support for IT systems and network topologies.",
     ],
   },
