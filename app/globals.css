@@ -1,15 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --bg: #e7e9ed;
-  --ink: #0e1014;
+  --bg: #0a0e1a;
+  --ink: #eaeefb;
 }
 
 @theme inline {
   --color-bg: var(--bg);
   --color-ink: var(--ink);
-  --font-sans: var(--font-geist);
-  --font-display: var(--font-archivo);
+  --font-sans: var(--font-inter-tight);
+  --font-serif: var(--font-serif-display);
 }
 
 html {
@@ -31,24 +31,44 @@ body {
   outline-offset: 3px;
 }
 
-/* Archivo's width axis is the display voice: expanded and heavy. */
-.wide {
-  font-family: var(--font-archivo);
-  font-stretch: 118%;
-  font-weight: 800;
-  letter-spacing: -0.03em;
-  line-height: 0.95;
+/* Headline with a soft light bloom, like text lit on a screen. */
+.glow {
+  text-shadow: 0 0 28px rgb(140 160 255 / 0.35), 0 0 2px rgb(200 210 255 / 0.45);
 }
 
-/* film grain on a fixed layer, never on scrolling content */
-body::after {
+/* The one serif word (Gloock, slanted by the browser), white fading to periwinkle. */
+.accent {
+  font-family: var(--font-serif-display);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  background: linear-gradient(100deg, #fff 10%, #7d8fd6 90%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  padding-right: 0.08em;
+}
+
+/* Window chrome: tray + hairline highlight on the top edge. */
+.frame {
+  border-radius: 1.25rem;
+  padding: 0.5rem;
+  background: rgb(255 255 255 / 0.03);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.06), 0 40px 120px -40px rgb(0 0 0 / 0.9);
+}
+.frame-inner {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.85rem;
+  background: linear-gradient(180deg, #1a2136, #0f1424);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.07);
+}
+.frame-inner::before {
   content: "";
-  position: fixed;
-  inset: 0;
-  z-index: 50;
-  pointer-events: none;
-  opacity: 0.035;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  position: absolute;
+  inset: 0 0 auto;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 15%, rgb(255 255 255 / 0.5) 50%, transparent 85%);
 }
 
 @media (prefers-reduced-motion: reduce) {

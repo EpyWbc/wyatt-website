@@ -1,20 +1,30 @@
 // All site content lives here. Edit this file, not the components.
-// TODO(wyatt): replace every placeholder below with real content.
 
 export const site = {
   name: "Wyatt Campbell",
-  role: "Software Developer",
-  tagline: "I build fast, thoughtful software and websites that feel alive.",
-  email: "you@example.com",
-  location: "Your City, ST",
-  resumePdf: "/resume.pdf",
-  links: [
-    { label: "LinkedIn", href: "https://www.linkedin.com/in/your-handle" },
-    { label: "Bitbucket", href: "https://bitbucket.org/your-handle" },
+  role: "Web Developer & Digital Marketer",
+  tagline: "Developer and digital marketer in Tallahassee, FL, building apps, websites, and AI-powered content for small businesses.",
+  // Hero headline; the accent word follows the last line in serif italic.
+  headline: ["Software, websites &", "strategy that help", "businesses"],
+  headlineAccent: "grow.",
+  // Hero subheading: first line bright, the rest muted.
+  intro: [
+    "Developer and digital marketer based in Tallahassee, FL.",
+    "Building apps, websites, and AI-powered content for small businesses.",
+    "B.S. Information Communication & Technology, Florida State University (expected May 2027).",
   ],
+  // TODO(wyatt): resume spells it "campbel10l"; confirm this is right.
+  email: "wyatt.campbel10l@outlook.com",
+  location: "Tallahassee, FL",
+  resumePdf: "/wyatt-personal/Wambell_Resume-Updated.pdf",
+  links: [
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/wyatt-campbell10/" },
+    // TODO(wyatt): add { label: "Bitbucket", href: "https://bitbucket.org/<you>" } once you have the URL.
+  ],
+  // TODO(wyatt): drafted from your resume; rewrite in your own voice.
   about: [
-    "Placeholder bio paragraph one. Who you are, what you study or do, what you care about building.",
-    "Placeholder bio paragraph two. What you're looking for next.",
+    "I'm an Information Communication & Technology student at Florida State University and an IT support associate at Epyon Technologies, where I manage more than ten websites. Day to day that means SEO, Google Ads, WordPress builds, and AI workflows that automate content creation.",
+    "I like the overlap between building things and getting them found. Outside of work I'm on the FSU Women's Basketball scout team, and you'll find me on a golf course or following FSU sports.",
   ],
   // Put files in public/images/ and reference as "/images/name.jpg"
   photos: [] as { src: string; alt: string }[],
@@ -70,15 +80,37 @@ export type Entry = { title: string; org: string; period: string; points: string
 
 export const experience: Entry[] = [
   {
-    title: "Job Title",
-    org: "Company",
-    period: "2025 — Present",
-    points: ["What you did, with a result if you have one.", "Another accomplishment."],
+    title: "Information Technology Support Associate",
+    org: "Epyon Technologies",
+    period: "Feb 2024 — Present",
+    points: [
+      "Manage 10+ websites, growing traffic through search engine optimization and Google Ads CPM campaigns.",
+      "Run AI and machine-learning workflows that automate content creation across those sites.",
+      "Build and support WordPress websites.",
+      "Provide introductory support for IT systems and network topologies.",
+    ],
+  },
+  {
+    title: "Security Guard / Floor Manager",
+    org: "Recess Club LLC",
+    period: "Aug 2023 — Feb 2024",
+    points: [
+      "Cold called and texted to sell tables nightly, driving revenue.",
+      "Managed large crowds and de-escalated conflicts with a small, communication-driven team.",
+    ],
   },
 ];
 
 export const education: Entry[] = [
-  { title: "B.S. Your Major", org: "Your University", period: "2022 — 2026", points: [] },
+  {
+    title: "B.S. Information Communication & Technology",
+    org: "Florida State University, College of Communication and Information",
+    period: "Expected May 2027",
+    points: ["Dean's List, Spring 2024 – Fall 2025"],
+  },
 ];
 
-export const skills: string[] = ["TypeScript", "React", "Next.js", "Java", "Python", "SQL", "Git", "Tailwind CSS"];
+export const skills: string[] = [
+  "Python", "Java (Android Studio)", "HTML/CSS", "Git (Bitbucket/GitHub)", "Linux CLI", "Jupyter Notebooks", "VS Code",
+  "SEO", "Google Ads (CPM)", "WordPress", "Shopify", "AI content automation",
+];

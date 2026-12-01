@@ -1,25 +1,18 @@
-import { site } from "@/content/site";
-import { Hero, Projects, Work, About, Resume, Contact } from "@/components/Sections";
-import { Nav } from "@/components/ui";
+import { Header, Hero, Work, Info, Footer } from "@/components/Sections";
 
 export default function Home() {
   return (
     <>
-      <a href="#projects" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-ink focus:px-4 focus:py-2 focus:text-white">
+      <a href="#work" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-ink focus:px-4 focus:py-2 focus:text-bg">
         Skip to content
       </a>
-      <Nav />
-      <Hero />
-      <main className="mx-auto max-w-7xl px-4 sm:px-10">
-        <Projects />
+      <Header />
+      <main>
+        <Hero />
         <Work />
-        <About />
-        <Resume />
-        <Contact />
+        <Info />
       </main>
-      <footer className="mx-auto max-w-7xl px-4 pb-10 text-sm text-ink/50 sm:px-10">
-        © {new Date().getFullYear()} {site.name}
-      </footer>
+      <Footer />
     </>
   );
 }
