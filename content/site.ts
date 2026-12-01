@@ -19,7 +19,7 @@ export const site = {
   resumePdf: "/wyatt-personal/Wambell_Resume-Updated.pdf",
   links: [
     { label: "LinkedIn", href: "https://www.linkedin.com/in/wyatt-campbell10/" },
-    // TODO(wyatt): add { label: "Bitbucket", href: "https://bitbucket.org/<you>" } once you have the URL.
+    { label: "GitHub", href: "https://github.com/WyattC-FSU-Coursework" },
   ],
   // TODO(wyatt): drafted from your resume; rewrite in your own voice.
   about: [
@@ -39,8 +39,29 @@ export type Project = {
   image?: string;
 };
 
-// Course repos go here after submission; the section stays hidden while empty.
-export const projects: Project[] = [];
+export const projects: Project[] = [
+  {
+    title: "Secure Java Web Application",
+    course: "LIS4368 · Advanced Web Applications Development",
+    description: "An MVC JSP/Servlet app on Tomcat with full CRUD on MySQL, client- and server-side validation, prepared statements against SQL injection, and JSTL escaping against XSS.",
+    stack: ["Java", "JSP / Servlets", "Tomcat", "MySQL"],
+    repo: "https://github.com/WyattC-FSU-Coursework/lis4368",
+  },
+  {
+    title: "Android Apps & PHP Portfolio",
+    course: "LIS4381 · Mobile Web Application Development",
+    description: "Android apps built in Android Studio, plus a PHP and MySQL pet store with regex validation, PDO prepared statements, and a jQuery DataTables view.",
+    stack: ["Java", "Android Studio", "PHP", "MySQL", "Bootstrap"],
+    repo: "https://github.com/WyattC-FSU-Coursework/lis4381",
+  },
+  {
+    title: "Data Analysis in Python & R",
+    course: "LIS4369 · Extensive Enterprise Solutions",
+    description: "Cleaning and analyzing real data sets with pandas, pulling market and economic data from FRED and yfinance, and charting it with Plotly and R.",
+    stack: ["Python", "pandas", "Jupyter", "Plotly", "R"],
+    repo: "https://github.com/WyattC-FSU-Coursework/lis4369",
+  },
+];
 
 export type WorkSite = {
   name: string;

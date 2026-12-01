@@ -7,8 +7,7 @@ const inter = Inter_Tight({ variable: "--font-inter-tight", subsets: ["latin"] }
 const serif = Gloock({ variable: "--font-serif-display", subsets: ["latin"], weight: "400" });
 
 export const metadata: Metadata = {
-  // TODO(wyatt): set to your domain, e.g. new URL("https://wyattcampbell.dev")
-  metadataBase: new URL("http://localhost:3000"),
+  metadataBase: new URL("https://www.wyattbcampbell.com"),
   title: `${site.name} — ${site.role}`,
   description: site.tagline,
   openGraph: { title: site.name, description: site.tagline, type: "website" },
