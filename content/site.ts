@@ -39,29 +39,8 @@ export type Project = {
   image?: string;
 };
 
-export const projects: Project[] = [
-  {
-    title: "Class Project One",
-    course: "CS 101 — Intro to Programming",
-    description: "One or two lines on what it does and what you personally built.",
-    stack: ["Java", "JUnit"],
-    repo: "https://bitbucket.org/your-handle/repo-one",
-  },
-  {
-    title: "Class Project Two",
-    course: "CS 201 — Data Structures",
-    description: "One or two lines on what it does and what you personally built.",
-    stack: ["C++"],
-    repo: "https://bitbucket.org/your-handle/repo-two",
-  },
-  {
-    title: "Class Project Three",
-    course: "CS 301 — Web Development",
-    description: "One or two lines on what it does and what you personally built.",
-    stack: ["React", "Node.js"],
-    repo: "https://bitbucket.org/your-handle/repo-three",
-  },
-];
+// Course repos go here after submission; the section stays hidden while empty.
+export const projects: Project[] = [];
 
 export type WorkSite = {
   name: string;
@@ -69,11 +48,26 @@ export type WorkSite = {
   role: string;
   url: string;
   image?: string;
+  tags?: string[];
 };
 
 export const work: WorkSite[] = [
-  { name: "Client Site One", client: "Client Name", role: "Design & Development", url: "https://example.com" },
-  { name: "Client Site Two", client: "Client Name", role: "Development", url: "https://example.com" },
+  {
+    name: "Mr. MowItAll",
+    client: "Lawn care, Tallahassee",
+    role: "Lead-generating website, plus a private dashboard where the owner receives client leads and plans his work weeks.",
+    url: "https://mrmowitalltlh.com/",
+    image: "/images/mr-mowitall.jpg",
+    tags: ["Website", "Lead intake", "Scheduling dashboard"],
+  },
+  {
+    name: "Ascension Football",
+    client: "Athlete representation",
+    role: "Website for a football agency covering services, team, testimonials and client roster. Client dashboard in progress.",
+    url: "https://www.ascension-football.com/",
+    image: "/images/ascension-football.jpg",
+    tags: ["Website", "Dashboard (in progress)"],
+  },
 ];
 
 export type Entry = { title: string; org: string; period: string; points: string[] };

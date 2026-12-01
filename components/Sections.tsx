@@ -128,7 +128,7 @@ export function Work() {
           <Label>Client sites</Label>
           <div className="space-y-6">
             {work.map((w) => (
-              <Card key={w.url + w.name} href={w.url} title={w.name} meta={w.client} text={w.role} image={w.image} />
+              <Card key={w.url + w.name} href={w.url} title={w.name} meta={w.client} text={w.role} tags={w.tags} image={w.image} />
             ))}
           </div>
         </div>
