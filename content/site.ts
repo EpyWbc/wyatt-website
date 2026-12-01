@@ -25,6 +25,7 @@ export const site = {
     "I'm an Information Communication & Technology student at Florida State University and an IT support associate at Epyon Technologies, where I manage more than ten websites. Day to day that means SEO, Google Ads, and AI workflows that automate content creation.",
     "I like the overlap between building things and getting them found. Outside of work you'll find me on a golf course or following FSU sports.",
   ],
+  portrait: { src: "/images/wyatt.jpg", alt: "Wyatt Campbell" },
   // Put files in public/images/ and reference as "/images/name.jpg"
   photos: [] as { src: string; alt: string }[],
 };

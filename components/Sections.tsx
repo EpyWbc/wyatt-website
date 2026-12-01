@@ -162,7 +162,10 @@ export function Info() {
   return (
     <section id="info" className="mx-auto max-w-5xl scroll-mt-28 space-y-20 px-4 py-24 sm:px-10">
       <Reveal className="grid gap-10 md:grid-cols-[1fr_1.4fr]">
-        <Label>About</Label>
+        <div>
+          <Label>About</Label>
+          <Image src={site.portrait.src} alt={site.portrait.alt} width={800} height={1000} className="aspect-[4/5] w-full max-w-72 rounded-2xl object-cover ring-1 ring-white/10" />
+        </div>
         <div className="space-y-5 text-xl leading-relaxed text-ink/80">
           {site.about.map((p) => <p key={p}>{p}</p>)}
         </div>
